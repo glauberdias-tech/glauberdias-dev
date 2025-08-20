@@ -1,15 +1,13 @@
-# 📂 Portfólio de Projetos  
+# 🚀 Construindo meu futuro em tecnologia  
 
-Este repositório será usado para organizar meus futuros projetos da faculdade e pessoais.  
+👋 Olá, eu sou o Glauber  
+
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+💻 Iniciando minha jornada em tecnologia, com interesse em desenvolvimento de software e inovação  
+🌱 Atualmente aprendendo lógica de programação e fundamentos da computação  
 
 ---
 
-## 🚀 Objetivo
-Registrar minha evolução como estudante de Análise e Desenvolvimento de Sistemas.  
-
----
-
-## 📚 O que você vai encontrar aqui no futuro
-- Exercícios e trabalhos da faculdade  
-- Projetos pessoais para praticar programação  
-- Estudos e anotações de aprendizado
+## 📫 Como me encontrar
+- [LinkedIn](https://www.linkedin.com/in/glauber-dias-9a1417356)  
+- ✉️ E-mail: glauberdiassilva0@gmail.com
